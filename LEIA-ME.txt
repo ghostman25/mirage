@@ -1,0 +1,5 @@
+MIRAGE — Site One Page
+Abra index.html no navegador para visualizar.
+Para publicar, envie o arquivo index.html para a hospedagem ou plataforma de sua preferência.
+O logo está incorporado no próprio HTML; não é necessário enviar imagens separadas.
+O formulário monta uma mensagem e abre o WhatsApp (81) 98969-2895.
